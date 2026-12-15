@@ -46,14 +46,18 @@ paths:
           schema:
             type: integer
           required: false
-          description: Maximum width in pixels (maintains aspect ratio)
+          description: >-
+            Maximum width in pixels (maintains aspect ratio). Raster images are
+            only shrunk; SVG input is rendered sharp at up to this size
           example: 1920
         - name: maxHeight
           in: query
           schema:
             type: integer
           required: false
-          description: Maximum height in pixels (maintains aspect ratio)
+          description: >-
+            Maximum height in pixels (maintains aspect ratio). Raster images are
+            only shrunk; SVG input is rendered sharp at up to this size
           example: 1080
       responses:
         '200':
