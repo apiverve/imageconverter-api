@@ -54,8 +54,8 @@ final _formatPatterns = {
 /// * [image] (required) - Upload an image file to convert (supported formats: HEIC, HEIF, AVIF, WebP, PNG, JPG, GIF, TIFF, BMP, PDF, SVG)
 /// * [outputFormat] (required) - Target format
 /// * [quality] - Output quality (applies to jpg/webp) [min: 1, max: 100]
-/// * [maxWidth] - Maximum width in pixels (maintains aspect ratio) [min: 1, max: 10000]
-/// * [maxHeight] - Maximum height in pixels (maintains aspect ratio) [min: 1, max: 10000]
+/// * [maxWidth] - Maximum width in pixels (maintains aspect ratio). Raster images are only shrunk; SVG input is rendered sharp at up to this size [min: 1, max: 10000]
+/// * [maxHeight] - Maximum height in pixels (maintains aspect ratio). Raster images are only shrunk; SVG input is rendered sharp at up to this size [min: 1, max: 10000]
 class ImageconverterClient {
   final String apiKey;
   final String baseUrl;
