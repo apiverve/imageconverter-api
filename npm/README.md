@@ -69,8 +69,8 @@ Pass additional parameters via `options.fields`:
 |-----------|------|-------------|
 | `outputFormat` | string | Target format *(required)* |
 | `quality` | integer | Output quality (applies to jpg/webp) |
-| `maxWidth` | integer | Maximum width in pixels (maintains aspect ratio) |
-| `maxHeight` | integer | Maximum height in pixels (maintains aspect ratio) |
+| `maxWidth` | integer | Maximum width in pixels (maintains aspect ratio). Raster images are only shrunk; SVG input is rendered sharp at up to this size |
+| `maxHeight` | integer | Maximum height in pixels (maintains aspect ratio). Raster images are only shrunk; SVG input is rendered sharp at up to this size |
 
 ```javascript
 api.executeWithFile('/path/to/file', {
