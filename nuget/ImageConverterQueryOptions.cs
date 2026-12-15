@@ -29,13 +29,13 @@ namespace APIVerve.API.ImageConverter
         public int? Quality { get; set; }
 
         /// <summary>
-        /// Maximum width in pixels (maintains aspect ratio)
+        /// Maximum width in pixels (maintains aspect ratio). Raster images are only shrunk; SVG input is rendered sharp at up to this size
         /// </summary>
         [JsonProperty("maxWidth")]
         public int? MaxWidth { get; set; }
 
         /// <summary>
-        /// Maximum height in pixels (maintains aspect ratio)
+        /// Maximum height in pixels (maintains aspect ratio). Raster images are only shrunk; SVG input is rendered sharp at up to this size
         /// </summary>
         [JsonProperty("maxHeight")]
         public int? MaxHeight { get; set; }
